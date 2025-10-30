@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">QuizAA</string>
+    <string name="question_australia">Алма по-казахски означает Яблоко!</string>
+    <string name="question_oceans">Улица Валиханова это бывшая улица Красина!</string>
+    <string name="question_mideast">Сайран это горная река в Алма-Ате!</string>
+    <string name="question_africa">Жулдыз это центральный район Алма-Аты!</string>
+    <string name="question_americas">Верный - так раньше называлась Алма-Ата!</string>
+    <string name="question_asia">Коктобе это телебашня в Алма-Ате!</string>
+    <string name="true_button">Да</string>
+    <string name="false_button">Нет</string>
+    <string name="idk_button">Не знаю</string>
+    <string name="next_button">Следующий</string>
+    <string name="prev_button">Предыдущий</string>
+    <string name="correct_toast">Правильно!</string>
+    <string name="incorrect_toast">Не верно!</string>
+    <string name="neutral_toast">Нажми Подсмотр!</string>
+    <string name="warning_text">Вы уверены, что хотите подсмотреть ответ?</string>
+    <string name="show_answer_button">Показать Ответ</string>
+    <string name="return_back_button">Назад</string>
+    <string name="cheat_button">Подсмотр!</string>
+    <string name="judgment_toast">Подсматривать нехорошо!)</string>
+    <string name="bravo_toast">Отлично! Без Подсмотра!</string>
+    <string name="empty_toast">""</string>
+</resources>
